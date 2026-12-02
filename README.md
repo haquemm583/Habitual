@@ -230,6 +230,14 @@ Milestone completion records a calendar date supplied by the browser. Completing
 
 Manual checks: create a milestone, link an existing task and habit, and create linked items on its detail page. Complete a task and a scheduled habit; verify progress after reload. Mark the milestone complete, reopen it, and check both list views. Delete it and verify linked items remain unassigned. Sign in with another account and verify that the milestone and its records are inaccessible.
 
+## AI Usage Disclosure
+
+AI tools assisted with Habitual's development in the following areas:
+
+- **GPT-6.1sol:** Code reviews, pull request reviews, Tailwind CSS style generation, habit logic and calculations, and assistance with deployment setup.
+- **Gemini Hydrogen 4:** Correcting code errors and planning the task database schema.
+- **Opus 5.5:** Assistance with unit test creation, database schema planning, code reviews, and app ideas.
+
 ## Working together
 
 Pull the latest main before starting work, create a branch for your task, and open a pull request when ready:
